@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LTE Apartments | Luxury Accommodation in Maribor</title>
+    <meta name="description" content="Experience luxury living in Maribor at LTE Apartments. Spacious, modern apartments with premium amenities hosted by Jernej.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <a href="index.html" class="logo">LTE <span>Apartments</span></a>
+        
+        <div class="menu-toggle" id="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav class="nav-menu" id="nav-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#apartments">Apartments</a></li>
+                <li><a href="#about">About Maribor</a></li>
+                <li><a href="#host">Your Host</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="images/maribordrava.jpg" alt="Maribor City View" class="hero-bg">
+        <div class="hero-content">
+            <h1>Experience Maribor in Luxury</h1>
+            <p>Premium apartments in the heart of Slovenia. Where comfort meets elegance.</p>
+            <a href="#apartments" class="btn btn-gold">View Apartments</a>
+        </div>
+    </section>
+
+    <!-- Apartments Grid -->
+    <section id="apartments" class="section-padding container">
+        <div class="text-center" style="margin-bottom: var(--spacing-lg); text-align: center;">
+            <h2>Our Collection</h2>
+            <p style="max-width: 600px; margin: 0 auto; color: #666;">Choose from our three distinct luxury apartments, each designed to provide an unforgettable stay.</p>
+        </div>
+
+        <div class="apartments-grid">
+            <!-- Big Open -->
+            <a href="big-open.html" class="apartment-card">
+                <img src="images/bigopen/hero1.avif" alt="Big Open Apartment" onerror="this.src='https://placehold.co/600x400/1a1a1a/d4af37?text=Big+Open'">
+                <div class="card-overlay">
+                    <h3>Big Open</h3>
+                    <p>90m² • Up to 8 Guests</p>
+                    <span class="btn btn-gold">Explore</span>
+                </div>
+            </a>
+
+            <!-- LTE High -->
+            <a href="lte-high.html" class="apartment-card">
+                <img src="images/ltehigh/livingroom.jpg" alt="LTE High Apartment" onerror="this.src='https://placehold.co/600x400/1a1a1a/d4af37?text=LTE+High'">
+                <div class="card-overlay">
+                    <h3>LTE High</h3>
+                    <p>Unique High Ceilings • Up to 6 Guests</p>
+                    <span class="btn btn-gold">Explore</span>
+                </div>
+            </a>
+
+            <!-- High Q -->
+            <a href="high-q.html" class="apartment-card">
+                <img src="images/highun/kitchen.jpg" alt="High Q Apartment" onerror="this.src='https://placehold.co/600x400/1a1a1a/d4af37?text=High+Q'">
+                <div class="card-overlay">
+                    <h3>Unique & High Q</h3>
+                    <p>Designer Interior • City Center</p>
+                    <span class="btn btn-gold">Explore</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- About / Location Section -->
+    <section id="about" class="section-padding" style="background-color: var(--color-white);">
+        <div class="container two-col-grid">
+            <div>
+                <h2>About Maribor</h2>
+                <p style="margin-bottom: 1rem;">Located near vineyards and just 5 minutes from the city center, our apartments offer the perfect base for exploring Slovenia's second-largest city. Enjoy the famous Lent district, the Old Vine House, and the beautiful Pohorje mountains.</p>
+                <ul style="list-style: none; margin-bottom: 2rem;">
+                    <li style="margin-bottom: 0.5rem;">✓ 5 min to City Center</li>
+                    <li style="margin-bottom: 0.5rem;">✓ 15 min to Pohorje Ski Resort</li>
+                    <li style="margin-bottom: 0.5rem;">✓ Close to Vineyards</li>
+                </ul>
+                <a href="https://www.google.com/maps/place/LTE+Apartments/@46.5765952,15.6547946,17z/data=!3m1!4b1!4m9!3m8!1s0x476f7659be6164e3:0x214f1b26680d2d93!5m2!4m1!1i2!8m2!3d46.5765915!4d15.6573695!16s%2Fg%2F11vwv7jjk9" target="_blank" class="btn">View on Google Maps</a>
+            </div>
+            <div class="map-container">
+                <!-- Simple placeholder for Map or image -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2720.597621421063!2d15.6547946!3d46.5765952!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476f7659be6164e3%3A0x214f1b26680d2d93!2sLTE%20Apartments!5e0!3m2!1sen!2ssi!4v1700000000000!5m2!1sen!2ssi" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Host Section -->
+    <section id="host" class="section-padding container">
+        <div class="host-section">
+            <div class="host-content">
+                <div class="host-profile">
+                    <img src="images/jernej%20host.png" alt="Host Jernej" onerror="this.src='https://placehold.co/150x150?text=Jernej'">
+                </div>
+                <div>
+                    <h2>Hosted by Jernej</h2>
+                    <p class="subtitle" style="color: var(--color-gold); font-weight: 600; margin-bottom: 1rem;">Superhost • 8 Years Hosting</p>
+                    <p>I'm obsessed with breathwork, yoga, pilates, and awareness. My goal is to provide a space where good vibes speak louder than words.</p>
+                    <p style="margin-top: 1rem; font-style: italic;">"Good vibes speak louder than words"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <h3>LTE Apartments</h3>
+            <p>Šentiljska c. 75, 2000 Maribor, Slovenia</p>
+            <div class="footer-links">
+                <a href="#">Home</a>
+                <a href="#">Apartments</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+            <p style="font-size: 0.8rem; opacity: 0.5;">&copy; 2024 LTE Apartments. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile Menu Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const navMenu = document.getElementById('nav-menu');
+            const navLinks = document.querySelectorAll('.nav-menu a');
+
+            // Toggle menu
+            menuBtn.addEventListener('click', () => {
+                menuBtn.classList.toggle('active');
+                navMenu.classList.toggle('active');
+                
+                // Toggle body scroll
+                if (navMenu.classList.contains('active')) {
+                    document.body.style.overflow = 'hidden';
+                } else {
+                    document.body.style.overflow = '';
+                }
+            });
+
+            // Close menu when clicking a link
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    menuBtn.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    document.body.style.overflow = '';
+                });
+            });
+        });
+    </script>
+</body>
+</html>

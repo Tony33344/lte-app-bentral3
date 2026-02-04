@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LTE High Apartment | LTE Apartments Maribor</title>
+    <meta name="description" content="Stay at the LTE High Apartment in Maribor. Unique high ceilings, aerial yoga hammock, and modern design. Perfect for up to 6 guests.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .apartment-header {
+            padding-top: calc(var(--header-height) + 2rem);
+            padding-bottom: 2rem;
+            text-align: center;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .gallery-grid img:first-child {
+            grid-column: span 2;
+            aspect-ratio: 16/9;
+            object-fit: cover;
+        }
+
+        .gallery-grid img:not(:first-child) {
+            aspect-ratio: 4/3;
+            object-fit: cover;
+        }
+        
+        @media (min-width: 1024px) {
+            .gallery-grid {
+                grid-template-columns: repeat(4, 1fr);
+                grid-template-rows: repeat(2, 200px);
+            }
+            .gallery-grid img:first-child {
+                grid-column: span 2;
+                grid-row: span 2;
+                height: 100%;
+            }
+        }
+
+        .details-grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        @media (min-width: 1024px) {
+            .details-grid {
+                grid-template-columns: 2fr 1fr;
+            }
+        }
+
+        .info-card {
+            background: var(--color-white);
+            padding: 2rem;
+            border: 1px solid rgba(0,0,0,0.05);
+            margin-bottom: 1.5rem;
+        }
+
+        .amenity-tag {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: #f0f0f0;
+            border-radius: 4px;
+            margin: 0 0.5rem 0.5rem 0;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <a href="index.html" class="logo">LTE <span>Apartments</span></a>
+        
+        <div class="menu-toggle" id="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav class="nav-menu" id="nav-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#apartments">Apartments</a></li>
+                <li><a href="index.html#about">About Maribor</a></li>
+                <li><a href="index.html#host">Your Host</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="apartment-header">
+            <h1>LTE High Apartment</h1>
+            <p>Unique High Ceilings • Up to 6 Guests • Yoga Hammock</p>
+        </section>
+
+        <!-- Gallery -->
+        <section class="gallery-grid">
+            <img src="images/ltehigh/livingroom.jpg" alt="LTE High Living Room" onerror="this.src='https://placehold.co/800x600?text=Living+Room'">
+            <img src="images/ltehigh/bedroom.jpg" alt="Bedroom" onerror="this.src='https://placehold.co/400x300?text=Bedroom'">
+            <img src="images/ltehigh/kitchendetails2.jpg" alt="Kitchen" onerror="this.src='https://placehold.co/400x300?text=Kitchen'">
+            <img src="images/ltehigh/bathrooom.avif" alt="Bathroom" onerror="this.src='https://placehold.co/400x300?text=Bathroom'">
+            <img src="images/ltehigh/details.jpg" alt="Details" onerror="this.src='https://placehold.co/400x300?text=Details'">
+        </section>
+
+        <div class="details-grid">
+            <!-- Left Column: Description & Details -->
+            <div class="content-col">
+                <div class="info-card">
+                    <h2>Living the HIGH experience</h2>
+                    <p>Open space, high ceilings, new and innovative. Relax and fill your energy in our aerial yoga hammock. This unique apartment is filled with positive energy and located just 5 minutes from the town center.</p>
+                    
+                    <h3 style="margin-top: 1.5rem;">The Space</h3>
+                    <p>Located on the 1st floor of a house, this apartment is very warm and cozy with automated heating and ventilation. It features a unique bathroom with wood details and floor heating.</p>
+                    
+                    <h3 style="margin-top: 1.5rem;">Sleeping Arrangements</h3>
+                    <p><strong>Bedroom:</strong> 1 Queen bed</p>
+                    <p><strong>Living Room:</strong> 2 Single beds, 1 Sofa bed</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Amenities</h3>
+                    <div style="margin-top: 1rem;">
+                        <span class="amenity-tag">Wifi</span>
+                        <span class="amenity-tag">Free Parking</span>
+                        <span class="amenity-tag">Kitchen</span>
+                        <span class="amenity-tag">Washer (In building)</span>
+                        <span class="amenity-tag">Dryer</span>
+                        <span class="amenity-tag">Air Conditioning</span>
+                        <span class="amenity-tag">EV Charger</span>
+                        <span class="amenity-tag">Dedicated Workspace</span>
+                        <span class="amenity-tag">Smart TV + Netflix</span>
+                        <span class="amenity-tag">Pets Allowed</span>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3>House Rules</h3>
+                    <ul style="margin-left: 1.2rem; margin-top: 1rem;">
+                        <li>Check-in after 4:00 PM</li>
+                        <li>Checkout before 11:00 AM</li>
+                        <li>Max guests: 6</li>
+                        <li>No smoking</li>
+                        <li>No parties or events</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Right Column: Booking Widget -->
+            <div class="booking-col">
+                <div id="booking-widget-container">
+                    <!-- Bentral Iframe Placeholder -->
+                    <div style="text-align: center; color: #888;">
+                        <p><strong>Booking Availability</strong></p>
+                        <p>Loading calendar...</p>
+                        <!-- Paste your Bentral iframe code here -->
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <h3>Location</h3>
+                    <p>Šentiljska c. 75, 2000 Maribor</p>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">Close to city center, bus stops 20m away, ski center 15 min by car.</p>
+                    <a href="https://www.google.com/maps/place/LTE+Apartments/@46.5765952,15.6547946,17z/data=!3m1!4b1!4m9!3m8!1s0x476f7659be6164e3:0x214f1b26680d2d93!5m2!4m1!1i2!8m2!3d46.5765915!4d15.6573695!16s%2Fg%2F11vwv7jjk9" target="_blank" class="btn btn-gold" style="width: 100%; text-align: center; margin-top: 1rem;">Get Directions</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <h3>LTE Apartments</h3>
+            <p>Šentiljska c. 75, 2000 Maribor, Slovenia</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#apartments">Apartments</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+            <p style="font-size: 0.8rem; opacity: 0.5;">&copy; 2024 LTE Apartments. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile Menu Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const navMenu = document.getElementById('nav-menu');
+            const navLinks = document.querySelectorAll('.nav-menu a');
+
+            // Toggle menu
+            menuBtn.addEventListener('click', () => {
+                menuBtn.classList.toggle('active');
+                navMenu.classList.toggle('active');
+                
+                // Toggle body scroll
+                if (navMenu.classList.contains('active')) {
+                    document.body.style.overflow = 'hidden';
+                } else {
+                    document.body.style.overflow = '';
+                }
+            });
+
+            // Close menu when clicking a link
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    menuBtn.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    document.body.style.overflow = '';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
